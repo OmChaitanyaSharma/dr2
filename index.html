@@ -1,0 +1,1389 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dr. Sarah Kitner, MD, CCFP | Toronto Family Physician &amp; Pre-Med Mentor</title>
+  <meta
+    name="description"
+    content="Sarah Kitner, MD, CCFP (@that.doctor.chick) — Family Medicine Physician at Yorkview Medical Center in Toronto, MSc in Kinesiology, and Medical School Mentor."
+  />
+  <meta name="theme-color" content="#1B4332" />
+
+  <!-- Open Graph / Social Meta -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Dr. Sarah Kitner, MD, CCFP | Family Medicine &amp; Pre-Med Mentorship" />
+  <meta
+    property="og:description"
+    content="Now accepting new family practice patients at Yorkview Medical Center in Toronto—and mentoring non-traditional applicants on the path to medical school."
+  />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Dr. Sarah Kitner, MD, CCFP (@that.doctor.chick)" />
+  <meta
+    name="twitter:description"
+    content="Toronto Family Medicine Physician (Yorkview Medical Center), MSc Kinesiology, and Pre-Med Mentor."
+  />
+
+  <!-- Inline SVG Favicon (zero external asset dependency) -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%231B4332'/%3E%3Cpath d='M32 16v32M16 32h32' stroke='%23FAF8F5' stroke-width='5' stroke-linecap='round'/%3E%3Ccircle cx='46' cy='18' r='5' fill='%23D4A373'/%3E%3C/svg%3E"
+  />
+
+  <!-- Structured Data (Schema.org Physician + MedicalClinic) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Physician",
+      "name": "Dr. Sarah Kitner, MD, CCFP",
+      "alternateName": "@that.doctor.chick",
+      "description": "Family Medicine Physician in Toronto practicing at Yorkview Medical Center, MSc in Kinesiology, and Medical School Mentor.",
+      "medicalSpecialty": "FamilyPractice",
+      "email": "mailto:kitner.sarah@gmail.com",
+      "telephone": "+1-416-633-3711",
+      "sameAs": [
+        "https://www.instagram.com/that.doctor.chick/"
+      ],
+      "worksFor": {
+        "@type": "MedicalClinic",
+        "name": "Yorkview Medical Center",
+        "telephone": "+1-416-633-3711",
+        "address": {
+          "@type": "PostalAddress",
+          "addressLocality": "Toronto",
+          "addressRegion": "ON",
+          "addressCountry": "CA"
+        }
+      }
+    }
+  </script>
+
+  <!-- Typography: Fraunces (Display Serif) + Inter (Body) + JetBrains Mono (Credential Chips) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            cream: {
+              DEFAULT: '#FAF8F5',
+              warm: '#F3EDE3'
+            },
+            forest: {
+              DEFAULT: '#1B4332',
+              dark: '#133124',
+              light: '#2D6A4F',
+              tint: '#EBF2EE'
+            },
+            terracotta: {
+              DEFAULT: '#D4A373',
+              deep: '#B97F4B',
+              soft: '#F7EDE2',
+              border: '#E5CCB2'
+            },
+            ink: {
+              DEFAULT: '#17231D',
+              muted: '#4A5951'
+            }
+          },
+          fontFamily: {
+            display: ['"Fraunces"', 'Georgia', 'serif'],
+            sans: ['"Inter"', 'system-ui', '-apple-system', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace']
+          },
+          boxShadow: {
+            editorial: '0 22px 48px -22px rgba(27, 67, 50, 0.18)',
+            card: '0 10px 28px -18px rgba(27, 67, 50, 0.14)',
+            float: '0 16px 36px -14px rgba(23, 35, 29, 0.20)'
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    :root {
+      --ease-weighted: cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    html,
+    body {
+      background-color: #FAF8F5;
+      color: #17231D;
+      font-family: 'Inter', system-ui, -apple-system, sans-serif;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    h1,
+    h2,
+    h3,
+    .font-display {
+      font-family: 'Fraunces', Georgia, serif;
+      letter-spacing: -0.02em;
+    }
+
+    .weighted-transition {
+      transition:
+        transform 0.38s var(--ease-weighted),
+        box-shadow 0.38s var(--ease-weighted),
+        background-color 0.25s var(--ease-weighted),
+        border-color 0.25s var(--ease-weighted),
+        color 0.25s var(--ease-weighted);
+    }
+
+    /* Subtle editorial dot pattern */
+    .clinical-dots {
+      background-image: radial-gradient(rgba(27, 67, 50, 0.08) 1px, transparent 1px);
+      background-size: 26px 26px;
+    }
+
+    /* Custom focus ring for keyboard accessibility */
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    select:focus-visible,
+    textarea:focus-visible {
+      outline: 2px solid #1B4332;
+      outline-offset: 2px;
+    }
+
+    /* Graceful portrait fallback layering */
+    .portrait-frame {
+      background:
+        radial-gradient(circle at 22% 18%, rgba(212, 163, 115, 0.26), transparent 52%),
+        radial-gradient(circle at 82% 82%, rgba(45, 106, 79, 0.28), transparent 58%),
+        linear-gradient(160deg, #1B4332 0%, #143326 62%, #0E261C 100%);
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      *,
+      *::before,
+      *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+</head>
+<body class="bg-cream text-ink selection:bg-terracotta/30 selection:text-forest-dark">
+  <!-- Skip Link -->
+  <a
+    href="#main-content"
+    class="sr-only focus:not-sr-only focus:fixed focus:top-3 focus:left-3 focus:z-50 focus:rounded-full focus:bg-forest focus:px-5 focus:py-3 focus:text-sm focus:font-semibold focus:text-white focus:shadow-lg"
+  >
+    Skip to main content
+  </a>
+
+  <!-- Top Utility Banner (Mobile & Desktop) -->
+  <div class="bg-forest text-cream/95 border-b border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 flex flex-wrap items-center justify-between gap-2 text-xs sm:text-sm">
+      <div class="flex items-center gap-2 min-w-0">
+        <span class="inline-block h-2 w-2 rounded-full bg-terracotta shrink-0" aria-hidden="true"></span>
+        <span class="truncate">Now accepting new family practice patients at <strong>Yorkview Medical Center</strong> (Toronto)</span>
+      </div>
+      <a
+        href="tel:+14166333711"
+        class="inline-flex items-center gap-1.5 font-mono text-xs text-terracotta hover:text-white weighted-transition shrink-0 py-0.5"
+      >
+        <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+          <path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+        </svg>
+        416-633-3711
+      </a>
+    </div>
+  </div>
+
+  <!-- Sticky Navigation -->
+  <header class="sticky top-0 z-40 bg-cream/90 backdrop-blur-md border-b border-forest/10">
+    <nav class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 sm:h-20 flex items-center justify-between gap-4" aria-label="Primary Navigation">
+      <!-- Brand -->
+      <a href="#top" class="flex items-center gap-3 min-w-0 group">
+        <div class="w-10 h-10 rounded-xl bg-forest text-cream flex items-center justify-center font-display font-semibold text-base shadow-sm group-hover:bg-forest-dark weighted-transition shrink-0">
+          SK
+        </div>
+        <div class="min-w-0">
+          <p class="font-display font-semibold text-base sm:text-lg text-ink leading-tight truncate">
+            Sarah Kitner, MD, CCFP
+          </p>
+          <p class="font-mono text-[11px] text-forest-light tracking-tight truncate">
+            @that.doctor.chick • Toronto, ON
+          </p>
+        </div>
+      </a>
+
+      <!-- Desktop Links -->
+      <div class="hidden lg:flex items-center gap-7 text-sm font-medium text-ink-muted">
+        <a href="#tracks" class="hover:text-forest weighted-transition py-2">Family Practice</a>
+        <a href="#mentorship" class="hover:text-forest weighted-transition py-2">Pre-Med Mentorship</a>
+        <a href="#perks" class="hover:text-forest weighted-transition py-2">Partner Perks</a>
+        <a href="#inquire" class="hover:text-forest weighted-transition py-2">Contact</a>
+      </div>
+
+      <!-- Desktop CTAs + Mobile Menu Button -->
+      <div class="flex items-center gap-2 sm:gap-3">
+        <a
+          href="#inquire"
+          data-select-track="patient"
+          class="hidden sm:inline-flex items-center justify-center min-h-[44px] px-5 py-2.5 rounded-full bg-forest text-white text-sm font-semibold hover:bg-forest-dark hover:-translate-y-0.5 shadow-sm weighted-transition"
+        >
+          Register as Patient
+        </a>
+
+        <button
+          id="mobile-menu-btn"
+          type="button"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+          aria-label="Open navigation menu"
+          class="lg:hidden inline-flex items-center justify-center w-11 h-11 rounded-xl border border-forest/15 bg-white text-forest hover:bg-forest-tint weighted-transition"
+        >
+          <svg id="menu-icon-open" class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+          <svg id="menu-icon-close" class="w-5 h-5 hidden" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </nav>
+
+    <!-- Mobile Navigation Drawer -->
+    <div
+      id="mobile-drawer"
+      class="lg:hidden hidden border-t border-forest/10 bg-cream px-4 py-5 shadow-lg"
+    >
+      <div class="flex flex-col gap-1.5">
+        <a href="#tracks" class="mobile-nav-link flex items-center justify-between min-h-[44px] px-4 rounded-xl text-base font-medium text-ink hover:bg-forest-tint weighted-transition">
+          <span>Family Practice (Toronto)</span>
+          <span class="font-mono text-xs text-forest">01</span>
+        </a>
+        <a href="#mentorship" class="mobile-nav-link flex items-center justify-between min-h-[44px] px-4 rounded-xl text-base font-medium text-ink hover:bg-forest-tint weighted-transition">
+          <span>Pre-Med Mentorship</span>
+          <span class="font-mono text-xs text-forest">02</span>
+        </a>
+        <a href="#perks" class="mobile-nav-link flex items-center justify-between min-h-[44px] px-4 rounded-xl text-base font-medium text-ink hover:bg-forest-tint weighted-transition">
+          <span>Study &amp; Wellness Perks</span>
+          <span class="font-mono text-xs text-forest">03</span>
+        </a>
+        <a href="#inquire" class="mobile-nav-link flex items-center justify-between min-h-[44px] px-4 rounded-xl text-base font-medium text-ink hover:bg-forest-tint weighted-transition">
+          <span>Inquiry &amp; Partnerships</span>
+          <span class="font-mono text-xs text-forest">04</span>
+        </a>
+      </div>
+      <div class="mt-4 pt-4 border-t border-forest/10 grid grid-cols-1 gap-2.5">
+        <a
+          href="#inquire"
+          data-select-track="patient"
+          class="mobile-nav-link inline-flex items-center justify-center min-h-[46px] px-5 rounded-full bg-forest text-white text-sm font-semibold"
+        >
+          Register as a New Patient
+        </a>
+        <a
+          href="tel:+14166333711"
+          class="inline-flex items-center justify-center gap-2 min-h-[46px] px-5 rounded-full border border-forest/20 bg-white text-forest text-sm font-semibold"
+        >
+          Call Yorkview Medical: 416-633-3711
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section id="top" class="relative clinical-dots overflow-hidden">
+      <div
+        aria-hidden="true"
+        class="pointer-events-none absolute -top-28 right-0 w-[34rem] h-[34rem] rounded-full bg-terracotta/15 blur-3xl"
+      ></div>
+      <div
+        aria-hidden="true"
+        class="pointer-events-none absolute bottom-0 -left-24 w-[28rem] h-[28rem] rounded-full bg-forest/10 blur-3xl"
+      ></div>
+
+      <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-10 pb-16 sm:pt-14 sm:pb-20 lg:pt-20 lg:pb-24">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+          <!-- Left Column: Copy & CTAs -->
+          <div class="lg:col-span-7 space-y-6">
+            <!-- Pill Badge -->
+            <div class="inline-flex items-center gap-2 px-3.5 py-2 rounded-full bg-white border border-forest/15 shadow-sm max-w-full">
+              <span class="w-2 h-2 rounded-full bg-forest shrink-0" aria-hidden="true"></span>
+              <span class="font-mono text-[11px] sm:text-xs font-medium text-forest tracking-tight">
+                Family Physician (MD, CCFP) • Kinesiology, MSc • Toronto, ON
+              </span>
+            </div>
+
+            <!-- Headline -->
+            <h1 class="font-display font-semibold text-3xl sm:text-5xl lg:text-[3.35rem] text-ink leading-[1.12]">
+              Compassionate Family Medicine &amp; Practical Pre-Med Mentorship
+            </h1>
+
+            <!-- Subheadline -->
+            <p class="text-base sm:text-lg lg:text-xl text-ink-muted leading-relaxed max-w-2xl">
+              Now accepting new family practice patients in Toronto—and helping non-traditional applicants navigate the path to medical school.
+            </p>
+
+            <!-- Hero CTAs -->
+            <div class="flex flex-col sm:flex-row sm:flex-wrap items-stretch sm:items-center gap-3.5 pt-2">
+              <a
+                href="#inquire"
+                data-select-track="patient"
+                class="inline-flex items-center justify-center gap-2 min-h-[50px] px-7 py-3.5 rounded-full bg-forest text-white text-sm sm:text-base font-semibold shadow-editorial hover:bg-forest-dark hover:-translate-y-0.5 weighted-transition"
+              >
+                <span>Register as a New Patient</span>
+                <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6" />
+                </svg>
+              </a>
+
+              <a
+                href="#mentorship"
+                class="inline-flex items-center justify-center gap-2 min-h-[50px] px-7 py-3.5 rounded-full bg-white border border-forest/20 text-forest text-sm sm:text-base font-semibold shadow-card hover:bg-terracotta-soft hover:border-terracotta weighted-transition"
+              >
+                <span>Pre-Med Mentorship &amp; Resources</span>
+              </a>
+            </div>
+
+            <!-- Trust & Snapshot Metrics -->
+            <div class="pt-4 border-t border-forest/10 grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6">
+              <div>
+                <p class="font-mono text-[11px] uppercase tracking-wider text-forest-light">Clinic Practice</p>
+                <p class="mt-0.5 text-sm font-semibold text-ink">Yorkview Medical Center</p>
+                <p class="text-xs text-ink-muted">Toronto, Ontario (OHIP)</p>
+              </div>
+              <div>
+                <p class="font-mono text-[11px] uppercase tracking-wider text-forest-light">Academic Foundation</p>
+                <p class="mt-0.5 text-sm font-semibold text-ink">MD, CCFP &amp; MSc Kinesiology</p>
+                <p class="text-xs text-ink-muted">Movement &amp; preventive health</p>
+              </div>
+              <div>
+                <p class="font-mono text-[11px] uppercase tracking-wider text-forest-light">Non-Traditional Path</p>
+                <p class="mt-0.5 text-sm font-semibold text-ink">3.54 GPA &amp; 503 MCAT &rarr; MD</p>
+                <p class="text-xs text-ink-muted">Mentor @that.doctor.chick</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Column: Portrait Card (id="doctor-headshot") + Floating Badge -->
+          <div class="lg:col-span-5">
+            <div class="relative mx-auto max-w-md lg:max-w-none">
+              <!-- Decorative accent frame -->
+              <div
+                aria-hidden="true"
+                class="hidden sm:block absolute -inset-3 rounded-[2rem] border border-terracotta/50 bg-terracotta-soft/40 -rotate-2"
+              ></div>
+
+              <!-- Portrait Card with Graceful Fallback Styling -->
+              <div
+                id="doctor-headshot"
+                class="relative rounded-[1.75rem] bg-white p-3 sm:p-4 shadow-editorial border border-forest/15"
+              >
+                <div class="portrait-frame relative rounded-[1.25rem] overflow-hidden aspect-[4/5] flex flex-col justify-between p-6 text-cream">
+                  <!-- Soft ambient highlights -->
+                  <div class="flex items-center justify-between gap-2 relative z-10">
+                    <span class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-white/10 backdrop-blur-sm border border-white/15 font-mono text-[11px] text-cream">
+                      CCFP • CPSO Licensed
+                    </span>
+                    <span class="font-mono text-[11px] text-terracotta">Toronto, ON</span>
+                  </div>
+
+                  <!-- Bespoke Vector Portrait Silhouette & Clinical Emblem (Zero external dependency; graceful fallback layer) -->
+                  <div class="relative z-10 my-auto flex flex-col items-center text-center py-4">
+                    <div class="relative w-40 h-40 sm:w-48 sm:h-48 rounded-full border-2 border-terracotta/60 bg-forest-dark/60 flex items-center justify-center shadow-inner overflow-hidden">
+                      <!-- Optional real photo hook: if a local headshot is added later, it sits cleanly over the SVG fallback -->
+                      <svg
+                        viewBox="0 0 200 200"
+                        class="w-full h-full"
+                        role="img"
+                        aria-label="Editorial portrait emblem for Dr. Sarah Kitner, MD, CCFP"
+                      >
+                        <defs>
+                          <linearGradient id="coatGrad" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#FAF8F5" />
+                            <stop offset="100%" stop-color="#E7E0D3" />
+                          </linearGradient>
+                          <linearGradient id="warmRing" x1="0" y1="0" x2="1" y2="1">
+                            <stop offset="0%" stop-color="#D4A373" />
+                            <stop offset="100%" stop-color="#E7C29E" />
+                          </linearGradient>
+                        </defs>
+                        <!-- Subtle botanical arc -->
+                        <circle cx="100" cy="100" r="88" fill="none" stroke="url(#warmRing)" stroke-opacity="0.35" stroke-width="1.5" stroke-dasharray="4 6" />
+                        <!-- Stylized medical portrait silhouette -->
+                        <circle cx="100" cy="76" r="28" fill="#D4A373" fill-opacity="0.9" />
+                        <path d="M50 174c4-32 24-50 50-50s46 18 50 50H50z" fill="url(#coatGrad)" />
+                        <!-- Coat lapels -->
+                        <path d="M84 125l16 32 16-32" fill="none" stroke="#1B4332" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+                        <!-- Stethoscope curve -->
+                        <path d="M74 128c-6 18 4 36 26 36s32-18 26-36" fill="none" stroke="#D4A373" stroke-width="3.2" stroke-linecap="round" />
+                        <circle cx="100" cy="166" r="5" fill="#1B4332" stroke="#D4A373" stroke-width="2" />
+                        <!-- Subtle monogram watermark -->
+                        <text x="100" y="83" text-anchor="middle" font-family="Fraunces, Georgia, serif" font-weight="600" font-size="22" fill="#17231D">SK</text>
+                      </svg>
+                    </div>
+
+                    <div class="mt-5">
+                      <p class="font-display text-2xl sm:text-[1.65rem] font-semibold text-white leading-tight">
+                        Dr. Sarah Kitner
+                      </p>
+                      <p class="mt-1 text-sm text-cream/85">
+                        MD, CCFP • MSc Kinesiology
+                      </p>
+                      <a
+                        href="https://www.instagram.com/that.doctor.chick/"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="mt-2 inline-flex items-center gap-1.5 font-mono text-xs text-terracotta hover:text-white weighted-transition"
+                      >
+                        <span>@that.doctor.chick</span>
+                        <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                          <path stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M7 7h10v10" />
+                        </svg>
+                      </a>
+                    </div>
+                  </div>
+
+                  <!-- Bottom Portrait Caption Strip -->
+                  <div class="relative z-10 rounded-xl bg-white/10 backdrop-blur-sm border border-white/15 px-4 py-3 flex items-center justify-between gap-3">
+                    <div>
+                      <p class="text-[11px] uppercase tracking-wider font-mono text-terracotta">Primary Practice</p>
+                      <p class="text-xs sm:text-sm font-medium text-white">Yorkview Medical Center, Toronto</p>
+                    </div>
+                    <span class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-terracotta text-ink font-semibold text-xs shrink-0" aria-hidden="true">
+                      MD
+                    </span>
+                  </div>
+                </div>
+              </div>
+
+              <!-- Floating Badge -->
+              <div class="mt-4 sm:mt-0 sm:absolute sm:-bottom-5 sm:-left-5 z-20 inline-flex items-center gap-2.5 rounded-2xl bg-white px-4 py-3 border border-forest/15 shadow-float">
+                <span class="relative flex h-3 w-3 shrink-0" aria-hidden="true">
+                  <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-emerald-500 opacity-60"></span>
+                  <span class="relative inline-flex rounded-full h-3 w-3 bg-emerald-600"></span>
+                </span>
+                <span class="text-xs sm:text-sm font-semibold text-ink">
+                  Taking New Patients • Yorkview Medical Center
+                </span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dual-Track Cards: Patients vs. Pre-Med Students -->
+    <section id="tracks" class="py-14 sm:py-20 lg:py-24 bg-white border-y border-forest/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-3xl mb-10 sm:mb-14">
+          <p class="font-mono text-xs uppercase tracking-widest text-terracotta-deep font-medium">
+            Two Ways We Can Work Together
+          </p>
+          <h2 class="mt-2 font-display font-semibold text-2xl sm:text-4xl text-ink leading-tight">
+            Evidence-based care in clinic. Honest mentorship online.
+          </h2>
+          <p class="mt-3 text-base sm:text-lg text-ink-muted leading-relaxed">
+            Whether you are looking for a dedicated family doctor in Toronto or navigating medical school admissions from a non-traditional starting point, choose your path below.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-7 lg:gap-8 items-stretch">
+          <!-- Track A — Family Practice (Toronto) -->
+          <article
+            id="practice"
+            class="lg:col-span-6 rounded-3xl bg-cream border border-forest/15 p-6 sm:p-8 lg:p-10 shadow-card flex flex-col justify-between weighted-transition hover:shadow-editorial hover:border-forest/30"
+          >
+            <div>
+              <div class="flex flex-wrap items-center justify-between gap-3">
+                <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-forest text-white font-mono text-xs">
+                  TRACK A • TORONTO PATIENTS
+                </span>
+                <span class="font-mono text-xs text-forest font-medium">Accepting Roster</span>
+              </div>
+
+              <h3 class="mt-5 font-display font-semibold text-2xl sm:text-3xl text-ink">
+                Family Practice at Yorkview Medical Center
+              </h3>
+
+              <p class="mt-3 text-sm sm:text-base text-ink-muted leading-relaxed">
+                Combining my clinical training as a <strong>Family Physician (MD, CCFP)</strong> with an academic background in <strong>MSc Kinesiology</strong>, I focus on whole-person, movement-informed preventive medicine—listening closely so you feel supported through every stage of life.
+              </p>
+
+              <!-- Care Highlights -->
+              <ul class="mt-6 space-y-3 text-sm sm:text-base text-ink">
+                <li class="flex items-start gap-3">
+                  <span class="mt-1 w-5 h-5 rounded-full bg-forest-tint text-forest flex items-center justify-center shrink-0" aria-hidden="true">
+                    <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="m5 13 4 4L19 7" />
+                    </svg>
+                  </span>
+                  <span><strong>Preventive &amp; Longitudinal Care:</strong> Routine check-ups, chronic disease management, women's health, and active lifestyle medicine.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="mt-1 w-5 h-5 rounded-full bg-forest-tint text-forest flex items-center justify-center shrink-0" aria-hidden="true">
+                    <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="m5 13 4 4L19 7" />
+                    </svg>
+                  </span>
+                  <span><strong>Kinesiology-Informed Perspective:</strong> Practical guidance for musculoskeletal health, physical activity, and sustainable habits.</span>
+                </li>
+              </ul>
+
+              <!-- Direct Registration Instructions Box -->
+              <div class="mt-7 rounded-2xl bg-white border border-forest/15 p-5">
+                <p class="font-mono text-xs uppercase tracking-wider text-forest font-medium">
+                  How to Register as a New Patient
+                </p>
+                <ol class="mt-3 space-y-2 text-sm text-ink-muted list-decimal list-inside">
+                  <li>
+                    Call <strong>Yorkview Medical Center</strong> directly at
+                    <a href="tel:+14166333711" class="font-semibold text-forest underline decoration-terracotta underline-offset-2 hover:text-forest-dark">416-633-3711</a>.
+                  </li>
+                  <li>Ask the reception team to register with <strong>Dr. Sarah Kitner</strong>.</li>
+                  <li>Have your Ontario Health Card (OHIP) ready, or submit a patient inquiry below for guidance.</li>
+                </ol>
+              </div>
+            </div>
+
+            <div class="mt-7 pt-6 border-t border-forest/10 flex flex-col sm:flex-row gap-3">
+              <a
+                href="tel:+14166333711"
+                class="inline-flex items-center justify-center gap-2 min-h-[48px] px-6 py-3 rounded-full bg-forest text-white text-sm font-semibold hover:bg-forest-dark weighted-transition"
+              >
+                <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z" />
+                </svg>
+                Call 416-633-3711
+              </a>
+              <a
+                href="#inquire"
+                data-select-track="patient"
+                class="inline-flex items-center justify-center min-h-[48px] px-6 py-3 rounded-full bg-white border border-forest/20 text-forest text-sm font-semibold hover:bg-forest-tint weighted-transition"
+              >
+                Patient Inquiry Form
+              </a>
+            </div>
+          </article>
+
+          <!-- Track B — Medical School Mentorship -->
+          <article
+            id="mentorship"
+            class="lg:col-span-6 rounded-3xl bg-forest text-cream p-6 sm:p-8 lg:p-10 shadow-editorial flex flex-col justify-between relative overflow-hidden"
+          >
+            <div
+              aria-hidden="true"
+              class="pointer-events-none absolute -top-24 -right-24 w-64 h-64 rounded-full bg-terracotta/15 blur-2xl"
+            ></div>
+
+            <div class="relative z-10">
+              <div class="flex flex-wrap items-center justify-between gap-3">
+                <span class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-terracotta text-ink font-mono text-xs font-medium">
+                  TRACK B • PRE-MED MENTORSHIP
+                </span>
+                <span class="font-mono text-xs text-terracotta">@that.doctor.chick</span>
+              </div>
+
+              <h3 class="mt-5 font-display font-semibold text-2xl sm:text-3xl text-white">
+                Medical School Mentorship for Non-Traditional Applicants
+              </h3>
+
+              <p class="mt-3 text-sm sm:text-base text-cream/85 leading-relaxed">
+                You do not need flawless numbers to become a compassionate physician. I earned admission and matched into Family Medicine from a <strong>3.54 undergrad GPA</strong> and <strong>503 MCAT</strong>—and now mentor applicants who felt counted out too early.
+              </p>
+
+              <!-- Journey Stats Pill Row -->
+              <div class="mt-6 grid grid-cols-3 gap-2.5 sm:gap-3">
+                <div class="rounded-2xl bg-white/10 border border-white/15 p-3.5 text-center">
+                  <p class="font-display text-xl sm:text-2xl font-semibold text-terracotta">3.54</p>
+                  <p class="mt-0.5 font-mono text-[11px] text-cream/80">Undergrad GPA</p>
+                </div>
+                <div class="rounded-2xl bg-white/10 border border-white/15 p-3.5 text-center">
+                  <p class="font-display text-xl sm:text-2xl font-semibold text-terracotta">503</p>
+                  <p class="mt-0.5 font-mono text-[11px] text-cream/80">MCAT Score</p>
+                </div>
+                <div class="rounded-2xl bg-white/10 border border-white/15 p-3.5 text-center">
+                  <p class="font-display text-xl sm:text-2xl font-semibold text-white">MD</p>
+                  <p class="mt-0.5 font-mono text-[11px] text-cream/80">CCFP Physician</p>
+                </div>
+              </div>
+
+              <!-- Mentorship Pillars -->
+              <ul class="mt-6 space-y-3 text-sm sm:text-base text-cream/90">
+                <li class="flex items-start gap-3">
+                  <span class="mt-1 w-5 h-5 rounded-full bg-terracotta/20 text-terracotta flex items-center justify-center shrink-0" aria-hidden="true">
+                    <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="m5 13 4 4L19 7" />
+                    </svg>
+                  </span>
+                  <span><strong>Extenuating-Circumstances Letters:</strong> Frame academic dips, personal challenges, or non-linear timelines with clarity, accountability, and strength.</span>
+                </li>
+                <li class="flex items-start gap-3">
+                  <span class="mt-1 w-5 h-5 rounded-full bg-terracotta/20 text-terracotta flex items-center justify-center shrink-0" aria-hidden="true">
+                    <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+                      <path stroke-linecap="round" stroke-linejoin="round" d="m5 13 4 4L19 7" />
+                    </svg>
+                  </span>
+                  <span><strong>Application Strategy &amp; Study Resources:</strong> Autobiographical sketches, graduate-degree pivots (MSc), and sustainable exam prep habits.</span>
+                </li>
+              </ul>
+            </div>
+
+            <div class="relative z-10 mt-7 pt-6 border-t border-white/15 flex flex-col sm:flex-row gap-3">
+              <a
+                href="#inquire"
+                data-select-track="mentorship"
+                class="inline-flex items-center justify-center gap-2 min-h-[48px] px-6 py-3 rounded-full bg-terracotta text-ink text-sm font-semibold hover:bg-white weighted-transition"
+              >
+                Request Mentorship
+                <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M5 12h14m-6-6 6 6-6 6" />
+                </svg>
+              </a>
+              <a
+                href="#perks"
+                class="inline-flex items-center justify-center min-h-[48px] px-6 py-3 rounded-full border border-white/25 text-white text-sm font-semibold hover:bg-white/10 weighted-transition"
+              >
+                Explore Study Perks
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Authentic Journey / Mentorship Playbook Strip -->
+    <section class="py-12 sm:py-16 bg-cream-warm/70 border-b border-forest/10">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="rounded-2xl bg-white p-6 border border-forest/10 shadow-card">
+            <span class="font-mono text-xs text-terracotta-deep font-medium">01 • KINESIOLOGY MSc</span>
+            <h3 class="mt-2 font-display text-xl font-semibold text-ink">Movement as Medicine</h3>
+            <p class="mt-2 text-sm text-ink-muted leading-relaxed">
+              Graduate research in Kinesiology shapes how I counsel patients on mobility, metabolic health, stress resilience, and sustainable preventive care.
+            </p>
+          </div>
+          <div class="rounded-2xl bg-white p-6 border border-forest/10 shadow-card">
+            <span class="font-mono text-xs text-terracotta-deep font-medium">02 • RESILIENT ADMISSIONS</span>
+            <h3 class="mt-2 font-display text-xl font-semibold text-ink">Context Beyond Metrics</h3>
+            <p class="mt-2 text-sm text-ink-muted leading-relaxed">
+              Coming from a 3.54 GPA &amp; 503 MCAT taught me how admissions committees read authentic reflection, growth trajectories, and well-written context letters.
+            </p>
+          </div>
+          <div class="rounded-2xl bg-white p-6 border border-forest/10 shadow-card">
+            <span class="font-mono text-xs text-terracotta-deep font-medium">03 • COMMUNITY VOICE</span>
+            <h3 class="mt-2 font-display text-xl font-semibold text-ink">Transparent Clinical Life</h3>
+            <p class="mt-2 text-sm text-ink-muted leading-relaxed">
+              On <a href="https://www.instagram.com/that.doctor.chick/" target="_blank" rel="noopener noreferrer" class="font-medium text-forest underline decoration-terracotta underline-offset-2">@that.doctor.chick</a>, I share real Canadian family medicine insights, study habits, and burnout-prevention routines.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Curated Study & Wellness Partner Perks -->
+    <section id="perks" class="py-14 sm:py-20 lg:py-24 bg-cream">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 sm:mb-12">
+          <div class="max-w-2xl">
+            <p class="font-mono text-xs uppercase tracking-widest text-terracotta-deep font-medium">
+              Curated Study &amp; Wellness Partner Perks
+            </p>
+            <h2 class="mt-2 font-display font-semibold text-2xl sm:text-4xl text-ink leading-tight">
+              Trusted tools I actually use—with community discounts.
+            </h2>
+          </div>
+          <p class="text-sm sm:text-base text-ink-muted max-w-md">
+            Exclusive savings arranged for pre-meds, medical students, residents, and clinicians following <span class="font-mono text-forest">@that.doctor.chick</span>.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-7">
+          <!-- Perk 1: CanadaQBank -->
+          <article class="rounded-3xl bg-white border border-forest/12 p-6 sm:p-7 shadow-card flex flex-col justify-between weighted-transition hover:-translate-y-1 hover:shadow-editorial">
+            <div>
+              <div class="flex items-center justify-between gap-3">
+                <span class="inline-flex items-center px-3 py-1 rounded-full bg-forest-tint text-forest font-mono text-xs font-medium">
+                  BOARD EXAM PREP
+                </span>
+                <span class="inline-flex items-center px-3 py-1 rounded-full bg-terracotta-soft text-ink font-mono text-xs font-semibold border border-terracotta-border">
+                  25% OFF
+                </span>
+              </div>
+              <h3 class="mt-5 font-display font-semibold text-xl sm:text-2xl text-ink">
+                CanadaQBank
+              </h3>
+              <p class="mt-2 text-sm text-ink-muted leading-relaxed">
+                <strong>25% Off Board Exam Study Material</strong> — Canadian-focused question banks and high-yield exam explanations for MCCQE1, medical licensing, and clinical rotations.
+              </p>
+            </div>
+            <div class="mt-6 pt-5 border-t border-forest/10 flex items-center justify-between gap-3">
+              <span class="font-mono text-xs text-forest-light">Partner Perk • @that.doctor.chick</span>
+              <button
+                type="button"
+                data-perk="CanadaQBank (25% Off Board Exam Study Material)"
+                class="perk-request-btn inline-flex items-center justify-center min-h-[44px] px-4 py-2 rounded-full bg-forest-tint text-forest text-xs font-semibold hover:bg-forest hover:text-white weighted-transition"
+              >
+                Request Code
+              </button>
+            </div>
+          </article>
+
+          <!-- Perk 2: Breethe Meditation -->
+          <article class="rounded-3xl bg-white border border-forest/12 p-6 sm:p-7 shadow-card flex flex-col justify-between weighted-transition hover:-translate-y-1 hover:shadow-editorial">
+            <div>
+              <div class="flex items-center justify-between gap-3">
+                <span class="inline-flex items-center px-3 py-1 rounded-full bg-forest-tint text-forest font-mono text-xs font-medium">
+                  MINDFULNESS &amp; SLEEP
+                </span>
+                <span class="inline-flex items-center px-3 py-1 rounded-full bg-terracotta-soft text-ink font-mono text-xs font-semibold border border-terracotta-border">
+                  30% OFF
+                </span>
+              </div>
+              <h3 class="mt-5 font-display font-semibold text-xl sm:text-2xl text-ink">
+                Breethe Meditation
+              </h3>
+              <p class="mt-2 text-sm text-ink-muted leading-relaxed">
+                <strong>30% Off Breethe Meditation</strong> — Guided stress resets, pre-exam calm, and sleep routines built for busy clinics, study blocks, and residency nights.
+              </p>
+            </div>
+            <div class="mt-6 pt-5 border-t border-forest/10 flex items-center justify-between gap-3">
+              <span class="font-mono text-xs text-forest-light">Partner Perk • @that.doctor.chick</span>
+              <button
+                type="button"
+                data-perk="Breethe Meditation (30% Off)"
+                class="perk-request-btn inline-flex items-center justify-center min-h-[44px] px-4 py-2 rounded-full bg-forest-tint text-forest text-xs font-semibold hover:bg-forest hover:text-white weighted-transition"
+              >
+                Request Code
+              </button>
+            </div>
+          </article>
+
+          <!-- Perk 3: Garde Malade Scrubs -->
+          <article class="rounded-3xl bg-white border border-forest/12 p-6 sm:p-7 shadow-card flex flex-col justify-between weighted-transition hover:-translate-y-1 hover:shadow-editorial">
+            <div>
+              <div class="flex items-center justify-between gap-3">
+                <span class="inline-flex items-center px-3 py-1 rounded-full bg-forest-tint text-forest font-mono text-xs font-medium">
+                  CLINICAL APPAREL
+                </span>
+                <span class="inline-flex items-center px-3 py-1 rounded-full bg-terracotta-soft text-ink font-mono text-xs font-semibold border border-terracotta-border">
+                  10% OFF
+                </span>
+              </div>
+              <h3 class="mt-5 font-display font-semibold text-xl sm:text-2xl text-ink">
+                Garde Malade Scrubs
+              </h3>
+              <p class="mt-2 text-sm text-ink-muted leading-relaxed">
+                <strong>10% Off Garde Malade Scrubs</strong> — Breathable, tailored Canadian clinical scrubs designed to move comfortably through full outpatient days and call shifts.
+              </p>
+            </div>
+            <div class="mt-6 pt-5 border-t border-forest/10 flex items-center justify-between gap-3">
+              <span class="font-mono text-xs text-forest-light">Partner Perk • @that.doctor.chick</span>
+              <button
+                type="button"
+                data-perk="Garde Malade Scrubs (10% Off)"
+                class="perk-request-btn inline-flex items-center justify-center min-h-[44px] px-4 py-2 rounded-full bg-forest-tint text-forest text-xs font-semibold hover:bg-forest hover:text-white weighted-transition"
+              >
+                Request Code
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Inquiry & Mentorship Form -->
+    <section id="inquire" class="py-14 sm:py-20 lg:py-24 bg-white border-t border-forest/10">
+      <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="rounded-[2rem] bg-cream border border-forest/15 p-6 sm:p-10 lg:p-12 shadow-editorial">
+          <div class="max-w-2xl">
+            <p class="font-mono text-xs uppercase tracking-widest text-terracotta-deep font-medium">
+              Direct Routing • kitner.sarah@gmail.com
+            </p>
+            <h2 class="mt-2 font-display font-semibold text-2xl sm:text-4xl text-ink leading-tight">
+              Get in touch with Dr. Sarah Kitner
+            </h2>
+            <p class="mt-2.5 text-sm sm:text-base text-ink-muted leading-relaxed">
+              Select your inquiry type below so your message routes cleanly with the right context. For urgent medical concerns or immediate clinic booking, call Yorkview Medical Center at <a href="tel:+14166333711" class="font-semibold text-forest underline decoration-terracotta underline-offset-2">416-633-3711</a>.
+            </p>
+          </div>
+
+          <!-- Track Toggle -->
+          <div
+            role="tablist"
+            aria-label="Inquiry Type"
+            class="mt-7 p-1.5 rounded-2xl bg-cream-warm border border-forest/10 grid grid-cols-1 sm:grid-cols-2 gap-1.5"
+          >
+            <button
+              id="tab-patient"
+              type="button"
+              role="tab"
+              aria-selected="true"
+              data-mode="patient"
+              class="inquiry-tab min-h-[48px] px-4 py-3 rounded-xl text-sm font-semibold text-left sm:text-center weighted-transition bg-forest text-white shadow-sm"
+            >
+              New Patient Inquiry (Toronto)
+            </button>
+            <button
+              id="tab-mentorship"
+              type="button"
+              role="tab"
+              aria-selected="false"
+              data-mode="mentorship"
+              class="inquiry-tab min-h-[48px] px-4 py-3 rounded-xl text-sm font-semibold text-left sm:text-center weighted-transition text-ink-muted hover:text-forest hover:bg-white/70"
+            >
+              Pre-Med Mentorship / Brand Partnership
+            </button>
+          </div>
+
+          <!-- Context Banner inside Form -->
+          <div
+            id="mode-notice"
+            class="mt-5 rounded-2xl bg-white border border-forest/15 px-4 py-3.5 text-xs sm:text-sm text-ink-muted flex items-start gap-3"
+          >
+            <span class="mt-0.5 w-2 h-2 rounded-full bg-forest shrink-0" aria-hidden="true"></span>
+            <p id="mode-notice-text">
+              <strong>Patient Privacy Note:</strong> Please avoid including sensitive personal health information (OHIP numbers, test results, or urgent symptoms) in this form. To register directly, call Yorkview Medical Center at <strong>416-633-3711</strong>.
+            </p>
+          </div>
+
+          <!-- Form -->
+          <form id="contact-form" class="mt-6 space-y-5" novalidate>
+            <input type="hidden" id="inquiry-mode" name="inquiryMode" value="New Patient Inquiry (Toronto)" />
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label for="full-name" class="block text-sm font-semibold text-ink mb-1.5">
+                  Full Name <span class="text-terracotta-deep">*</span>
+                </label>
+                <input
+                  id="full-name"
+                  name="fullName"
+                  type="text"
+                  required
+                  autocomplete="name"
+                  placeholder="Alex Morgan"
+                  class="w-full min-h-[48px] rounded-xl border border-forest/20 bg-white px-4 py-3 text-base text-ink placeholder:text-ink-muted/60 focus:border-forest weighted-transition"
+                />
+              </div>
+
+              <div>
+                <label for="email-address" class="block text-sm font-semibold text-ink mb-1.5">
+                  Your Email <span class="text-terracotta-deep">*</span>
+                </label>
+                <input
+                  id="email-address"
+                  name="email"
+                  type="email"
+                  required
+                  autocomplete="email"
+                  placeholder="you@example.com"
+                  class="w-full min-h-[48px] rounded-xl border border-forest/20 bg-white px-4 py-3 text-base text-ink placeholder:text-ink-muted/60 focus:border-forest weighted-transition"
+                />
+              </div>
+            </div>
+
+            <!-- Dynamic Fields: Patient Mode -->
+            <div id="patient-fields" class="grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label for="patient-phone" class="block text-sm font-semibold text-ink mb-1.5">
+                  Phone Number (Optional)
+                </label>
+                <input
+                  id="patient-phone"
+                  name="phone"
+                  type="tel"
+                  autocomplete="tel"
+                  placeholder="416-555-0140"
+                  class="w-full min-h-[48px] rounded-xl border border-forest/20 bg-white px-4 py-3 text-base text-ink placeholder:text-ink-muted/60 focus:border-forest weighted-transition"
+                />
+              </div>
+              <div>
+                <label for="patient-type" class="block text-sm font-semibold text-ink mb-1.5">
+                  Registration Inquiry Type
+                </label>
+                <select
+                  id="patient-type"
+                  name="patientType"
+                  class="w-full min-h-[48px] rounded-xl border border-forest/20 bg-white px-4 py-3 text-base text-ink focus:border-forest weighted-transition"
+                >
+                  <option value="Individual New Patient Registration">Individual New Patient Registration</option>
+                  <option value="Family / Household Registration">Family / Household Registration</option>
+                  <option value="Clinic Hours &amp; Intake Question">Clinic Hours &amp; Intake Question</option>
+                </select>
+              </div>
+            </div>
+
+            <!-- Dynamic Fields: Mentorship / Brand Partnership Mode -->
+            <div id="mentorship-fields" class="hidden grid grid-cols-1 sm:grid-cols-2 gap-5">
+              <div>
+                <label for="mentorship-topic" class="block text-sm font-semibold text-ink mb-1.5">
+                  Mentorship or Partnership Focus
+                </label>
+                <select
+                  id="mentorship-topic"
+                  name="mentorshipTopic"
+                  class="w-full min-h-[48px] rounded-xl border border-forest/20 bg-white px-4 py-3 text-base text-ink focus:border-forest weighted-transition"
+                >
+                  <option value="Extenuating-Circumstances Letter Guidance">Extenuating-Circumstances Letter Guidance</option>
+                  <option value="Non-Traditional Med School Application Review">Non-Traditional Med School Application Review</option>
+                  <option value="MCAT / Board Study Strategy">MCAT / Board Study Strategy</option>
+                  <option value="Brand Partnership / Media Inquiry">Brand Partnership / Media Inquiry</option>
+                  <option value="Partner Discount Code Request">Partner Discount Code Request</option>
+                </select>
+              </div>
+              <div>
+                <label for="applicant-background" class="block text-sm font-semibold text-ink mb-1.5">
+                  Current Stage / Organization
+                </label>
+                <input
+                  id="applicant-background"
+                  name="background"
+                  type="text"
+                  placeholder="e.g., 2026 Applicant, MSc Student, or Brand Team"
+                  class="w-full min-h-[48px] rounded-xl border border-forest/20 bg-white px-4 py-3 text-base text-ink placeholder:text-ink-muted/60 focus:border-forest weighted-transition"
+                />
+              </div>
+            </div>
+
+            <div>
+              <label for="inquiry-message" class="block text-sm font-semibold text-ink mb-1.5">
+                Message <span class="text-terracotta-deep">*</span>
+              </label>
+              <textarea
+                id="inquiry-message"
+                name="message"
+                rows="4"
+                required
+                placeholder="Share a brief note about your new patient inquiry, medical school journey, or partnership idea..."
+                class="w-full rounded-xl border border-forest/20 bg-white px-4 py-3 text-base text-ink placeholder:text-ink-muted/60 focus:border-forest weighted-transition"
+              ></textarea>
+            </div>
+
+            <!-- Inline Validation Error -->
+            <p id="form-error" role="alert" class="hidden text-sm font-medium text-red-700 bg-red-50 border border-red-200 rounded-xl px-4 py-3"></p>
+
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-1">
+              <button
+                type="submit"
+                class="inline-flex items-center justify-center gap-2 min-h-[50px] px-8 py-3.5 rounded-full bg-forest text-white text-sm sm:text-base font-semibold shadow-card hover:bg-forest-dark hover:-translate-y-0.5 weighted-transition"
+              >
+                <span>Send Inquiry to Dr. Kitner</span>
+                <svg class="w-4 h-4 shrink-0" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m22 2-7 20-4-9-9-4Z" />
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M22 2 11 13" />
+                </svg>
+              </button>
+              <p class="text-xs text-ink-muted">
+                Routes to <a href="mailto:kitner.sarah@gmail.com" class="font-mono text-forest underline underline-offset-2">kitner.sarah@gmail.com</a>
+              </p>
+            </div>
+          </form>
+
+          <!-- Instant On-Page Confirmation State -->
+          <div
+            id="form-confirmation"
+            tabindex="-1"
+            class="hidden mt-6 rounded-3xl bg-white border border-forest/20 p-6 sm:p-8 shadow-card"
+          >
+            <div class="flex items-start gap-4">
+              <div class="w-11 h-11 rounded-full bg-forest-tint text-forest flex items-center justify-center shrink-0" aria-hidden="true">
+                <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="m5 13 4 4L19 7" />
+                </svg>
+              </div>
+              <div class="min-w-0 flex-1">
+                <p class="font-mono text-xs uppercase tracking-wider text-forest-light">Inquiry Prepared</p>
+                <h3 class="mt-1 font-display text-2xl font-semibold text-ink">
+                  Thank you—your inquiry is ready for Dr. Kitner
+                </h3>
+                <p id="confirmation-summary" class="mt-2 text-sm sm:text-base text-ink-muted leading-relaxed"></p>
+
+                <div class="mt-5 flex flex-wrap items-center gap-3">
+                  <a
+                    id="mailto-launch-link"
+                    href="mailto:kitner.sarah@gmail.com"
+                    class="inline-flex items-center justify-center gap-2 min-h-[46px] px-6 py-2.5 rounded-full bg-forest text-white text-sm font-semibold hover:bg-forest-dark weighted-transition"
+                  >
+                    Open Email to kitner.sarah@gmail.com
+                  </a>
+                  <button
+                    id="copy-summary-btn"
+                    type="button"
+                    class="inline-flex items-center justify-center min-h-[46px] px-5 py-2.5 rounded-full border border-forest/20 bg-cream text-forest text-sm font-semibold hover:bg-forest-tint weighted-transition"
+                  >
+                    Copy Message Text
+                  </button>
+                  <button
+                    id="reset-form-btn"
+                    type="button"
+                    class="inline-flex items-center justify-center min-h-[46px] px-4 py-2.5 rounded-full text-sm font-medium text-ink-muted hover:text-forest weighted-transition"
+                  >
+                    Send Another Inquiry
+                  </button>
+                </div>
+                <p id="copy-feedback" class="hidden mt-2.5 font-mono text-xs text-forest"></p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-forest-dark text-cream/90 border-t border-white/10">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-14">
+      <div class="grid grid-cols-1 md:grid-cols-12 gap-8 pb-10 border-b border-white/15">
+        <div class="md:col-span-5 space-y-3">
+          <div class="flex items-center gap-3">
+            <div class="w-9 h-9 rounded-xl bg-terracotta text-ink flex items-center justify-center font-display font-semibold text-sm shrink-0">
+              SK
+            </div>
+            <div>
+              <p class="font-display font-semibold text-lg text-white">Sarah Kitner, MD, CCFP</p>
+              <p class="font-mono text-xs text-terracotta">Family Medicine • MSc Kinesiology</p>
+            </div>
+          </div>
+          <p class="text-sm text-cream/75 leading-relaxed max-w-md">
+            Practicing compassionate, movement-informed family medicine in Toronto and mentoring non-traditional pre-medical applicants.
+          </p>
+        </div>
+
+        <div class="md:col-span-4 space-y-2.5">
+          <p class="font-mono text-xs uppercase tracking-wider text-terracotta">Clinic &amp; Registration</p>
+          <p class="text-sm font-semibold text-white">Yorkview Medical Center</p>
+          <p class="text-sm text-cream/75">
+            Toronto, Ontario • Accepting new family practice patients. Call <a href="tel:+14166333711" class="text-white underline decoration-terracotta underline-offset-2 hover:text-terracotta">416-633-3711</a> to register with Dr. Sarah Kitner.
+          </p>
+        </div>
+
+        <div class="md:col-span-3 space-y-2.5">
+          <p class="font-mono text-xs uppercase tracking-wider text-terracotta">Connect</p>
+          <ul class="space-y-2 text-sm">
+            <li>
+              <a
+                href="https://www.instagram.com/that.doctor.chick/"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="inline-flex items-center gap-2 text-cream hover:text-terracotta weighted-transition"
+              >
+                <span>Instagram: @that.doctor.chick</span>
+                <svg class="w-3.5 h-3.5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path stroke-linecap="round" stroke-linejoin="round" d="M7 17 17 7M7 7h10v10" />
+                </svg>
+              </a>
+            </li>
+            <li>
+              <a
+                href="mailto:kitner.sarah@gmail.com"
+                class="text-cream/85 hover:text-terracotta weighted-transition"
+              >
+                kitner.sarah@gmail.com
+              </a>
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Standard Medical Disclaimer -->
+      <div class="pt-8 space-y-3 text-xs text-cream/70 leading-relaxed">
+        <p>
+          <strong class="text-cream/90">Medical Disclaimer:</strong> All information on this website and across <span class="font-mono">@that.doctor.chick</span> social channels is provided for general educational and informational purposes only. It does not constitute personalized medical advice, diagnosis, or treatment, and submitting an inquiry form or direct message does not establish a physician-patient relationship. For clinical care, existing and prospective patients must book through Yorkview Medical Center (<a href="tel:+14166333711" class="underline hover:text-white">416-633-3711</a>). If you are experiencing a medical emergency, call 911 or go to your nearest emergency department immediately.
+        </p>
+        <p class="text-cream/55">
+          &copy; <span id="current-year"></span> Dr. Sarah Kitner, MD, CCFP. Toronto, Ontario, Canada.
+        </p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Clean Vanilla JavaScript -->
+  <script>
+    (function () {
+      'use strict';
+
+      // Dynamic copyright year
+      var yearEl = document.getElementById('current-year');
+      if (yearEl) {
+        yearEl.textContent = String(new Date().getFullYear());
+      }
+
+      // Mobile drawer toggle
+      var menuBtn = document.getElementById('mobile-menu-btn');
+      var drawer = document.getElementById('mobile-drawer');
+      var iconOpen = document.getElementById('menu-icon-open');
+      var iconClose = document.getElementById('menu-icon-close');
+
+      function setDrawerOpen(isOpen) {
+        if (!menuBtn || !drawer) return;
+        menuBtn.setAttribute('aria-expanded', String(isOpen));
+        drawer.classList.toggle('hidden', !isOpen);
+        if (iconOpen && iconClose) {
+          iconOpen.classList.toggle('hidden', isOpen);
+          iconClose.classList.toggle('hidden', !isOpen);
+        }
+      }
+
+      if (menuBtn && drawer) {
+        menuBtn.addEventListener('click', function () {
+          var currentlyOpen = menuBtn.getAttribute('aria-expanded') === 'true';
+          setDrawerOpen(!currentlyOpen);
+        });
+
+        document.addEventListener('keydown', function (event) {
+          if (event.key === 'Escape') {
+            setDrawerOpen(false);
+          }
+        });
+
+        drawer.querySelectorAll('.mobile-nav-link').forEach(function (link) {
+          link.addEventListener('click', function () {
+            setDrawerOpen(false);
+          });
+        });
+      }
+
+      // Inquiry mode toggle (New Patient Inquiry vs. Pre-Med Mentorship / Brand Partnership)
+      var tabs = document.querySelectorAll('.inquiry-tab');
+      var hiddenModeInput = document.getElementById('inquiry-mode');
+      var patientFields = document.getElementById('patient-fields');
+      var mentorshipFields = document.getElementById('mentorship-fields');
+      var modeNoticeText = document.getElementById('mode-notice-text');
+      var messageInput = document.getElementById('inquiry-message');
+      var mentorshipTopicSelect = document.getElementById('mentorship-topic');
+
+      var MODE_CONFIG = {
+        patient: {
+          label: 'New Patient Inquiry (Toronto)',
+          notice:
+            '<strong>Patient Privacy Note:</strong> Please avoid including sensitive personal health information (OHIP numbers, test results, or urgent symptoms) in this form. To register directly, call Yorkview Medical Center at <strong>416-633-3711</strong>.',
+          placeholder:
+            'Let us know if you are inquiring for individual or family registration, preferred callback times, or questions about Yorkview Medical Center...'
+        },
+        mentorship: {
+          label: 'Pre-Med Mentorship / Brand Partnership',
+          notice:
+            '<strong>Mentorship &amp; Collaborations:</strong> Share where you are in your pre-med or medical journey—such as extenuating-circumstances letter guidance, study strategy, or brand partnership details.',
+          placeholder:
+            'Tell Sarah about your medical school application goals, extenuating-circumstances letter questions, or partnership proposal...'
+        }
+      };
+
+      function switchInquiryMode(mode) {
+        var config = MODE_CONFIG[mode] || MODE_CONFIG.patient;
+        if (hiddenModeInput) {
+          hiddenModeInput.value = config.label;
+        }
+
+        tabs.forEach(function (tab) {
+          var isSelected = tab.getAttribute('data-mode') === mode;
+          tab.setAttribute('aria-selected', String(isSelected));
+          if (isSelected) {
+            tab.classList.add('bg-forest', 'text-white', 'shadow-sm');
+            tab.classList.remove('text-ink-muted', 'hover:text-forest', 'hover:bg-white/70');
+          } else {
+            tab.classList.remove('bg-forest', 'text-white', 'shadow-sm');
+            tab.classList.add('text-ink-muted', 'hover:text-forest', 'hover:bg-white/70');
+          }
+        });
+
+        if (patientFields && mentorshipFields) {
+          patientFields.classList.toggle('hidden', mode !== 'patient');
+          mentorshipFields.classList.toggle('hidden', mode !== 'mentorship');
+        }
+
+        if (modeNoticeText) {
+          modeNoticeText.innerHTML = config.notice;
+        }
+
+        if (messageInput) {
+          messageInput.placeholder = config.placeholder;
+        }
+      }
+
+      tabs.forEach(function (tab) {
+        tab.addEventListener('click', function () {
+          switchInquiryMode(tab.getAttribute('data-mode'));
+        });
+      });
+
+      // CTA buttons that jump to form and pre-select the track
+      document.querySelectorAll('[data-select-track]').forEach(function (trigger) {
+        trigger.addEventListener('click', function () {
+          var track = trigger.getAttribute('data-select-track');
+          switchInquiryMode(track);
+          // If confirmation was showing, restore form so user can fill it out
+          showFormView();
+        });
+      });
+
+      // Partner perks buttons pre-fill mentorship/partner form
+      document.querySelectorAll('.perk-request-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var perkName = btn.getAttribute('data-perk') || 'Partner Perk';
+          switchInquiryMode('mentorship');
+          showFormView();
+          if (mentorshipTopicSelect) {
+            mentorshipTopicSelect.value = 'Partner Discount Code Request';
+          }
+          if (messageInput) {
+            messageInput.value = 'Hi Dr. Kitner! I would love details on claiming the ' + perkName + ' partner perk.';
+          }
+          var inquireSection = document.getElementById('inquire');
+          if (inquireSection) {
+            inquireSection.scrollIntoView({ behavior: 'smooth' });
+          }
+          var nameInput = document.getElementById('full-name');
+          if (nameInput) {
+            setTimeout(function () {
+              nameInput.focus();
+            }, 350);
+          }
+        });
+      });
+
+      // Form submission -> routes to kitner.sarah@gmail.com + instant on-page confirmation
+      var contactForm = document.getElementById('contact-form');
+      var formError = document.getElementById('form-error');
+      var confirmationBox = document.getElementById('form-confirmation');
+      var confirmationSummary = document.getElementById('confirmation-summary');
+      var mailtoLaunchLink = document.getElementById('mailto-launch-link');
+      var copySummaryBtn = document.getElementById('copy-summary-btn');
+      var copyFeedback = document.getElementById('copy-feedback');
+      var resetFormBtn = document.getElementById('reset-form-btn');
+      var lastFormattedPayload = '';
+
+      function showFormView() {
+        if (contactForm) contactForm.classList.remove('hidden');
+        if (confirmationBox) confirmationBox.classList.add('hidden');
+        if (formError) formError.classList.add('hidden');
+      }
+
+      if (contactForm) {
+        contactForm.addEventListener('submit', function (event) {
+          event.preventDefault();
+
+          var fullName = (document.getElementById('full-name').value || '').trim();
+          var email = (document.getElementById('email-address').value || '').trim();
+          var modeLabel = (hiddenModeInput && hiddenModeInput.value) || 'New Patient Inquiry (Toronto)';
+          var isPatient = modeLabel.indexOf('New Patient') !== -1;
+          var message = (messageInput && messageInput.value ? messageInput.value : '').trim();
+
+          var emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+          if (!fullName || !emailPattern.test(email) || !message) {
+            if (formError) {
+              formError.textContent = 'Please enter your name, a valid email address, and a brief message.';
+              formError.classList.remove('hidden');
+            }
+            return;
+          }
+
+          if (formError) {
+            formError.classList.add('hidden');
+          }
+
+          var extraLines = [];
+          if (isPatient) {
+            var phone = (document.getElementById('patient-phone').value || '').trim();
+            var patientType = document.getElementById('patient-type').value;
+            extraLines.push('Registration Type: ' + patientType);
+            if (phone) extraLines.push('Phone: ' + phone);
+          } else {
+            var topic = document.getElementById('mentorship-topic').value;
+            var background = (document.getElementById('applicant-background').value || '').trim();
+            extraLines.push('Focus: ' + topic);
+            if (background) extraLines.push('Stage / Organization: ' + background);
+          }
+
+          var subject = '[' + modeLabel + '] Inquiry from ' + fullName;
+          var bodyLines = [
+            'Inquiry Type: ' + modeLabel,
+            'Name: ' + fullName,
+            'Reply Email: ' + email
+          ].concat(extraLines).concat(['', 'Message:', message]);
+
+          lastFormattedPayload = bodyLines.join('\n');
+
+          var mailtoUrl =
+            'mailto:kitner.sarah@gmail.com?subject=' +
+            encodeURIComponent(subject) +
+            '&body=' +
+            encodeURIComponent(lastFormattedPayload);
+
+          if (mailtoLaunchLink) {
+            mailtoLaunchLink.setAttribute('href', mailtoUrl);
+          }
+
+          if (confirmationSummary) {
+            confirmationSummary.textContent =
+              'Your ' +
+              modeLabel +
+              ' message from ' +
+              fullName +
+              ' (' +
+              email +
+              ') is formatted for kitner.sarah@gmail.com. Use the button below to open your email app or copy the formatted message.';
+          }
+
+          contactForm.classList.add('hidden');
+          if (confirmationBox) {
+            confirmationBox.classList.remove('hidden');
+            confirmationBox.focus();
+          }
+          if (copyFeedback) {
+            copyFeedback.classList.add('hidden');
+          }
+
+          // Trigger mailto cleanly without interrupting the on-page confirmation state
+          try {
+            window.location.href = mailtoUrl;
+          } catch (e) {
+            // Fallback handled cleanly by on-page confirmation buttons
+          }
+        });
+      }
+
+      if (copySummaryBtn) {
+        copySummaryBtn.addEventListener('click', function () {
+          if (!lastFormattedPayload) return;
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(lastFormattedPayload).then(
+              function () {
+                if (copyFeedback) {
+                  copyFeedback.textContent = 'Copied formatted inquiry text to clipboard.';
+                  copyFeedback.classList.remove('hidden');
+                }
+              },
+              function () {
+                if (copyFeedback) {
+                  copyFeedback.textContent = 'Unable to access clipboard automatically—please use the email button above.';
+                  copyFeedback.classList.remove('hidden');
+                }
+              }
+            );
+          }
+        });
+      }
+
+      if (resetFormBtn) {
+        resetFormBtn.addEventListener('click', function () {
+          if (contactForm) contactForm.reset();
+          switchInquiryMode('patient');
+          showFormView();
+        });
+      }
+    })();
+  </script>
+</body>
+</html>
